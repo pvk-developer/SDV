@@ -96,9 +96,13 @@ def install_minimum(c):
 
 @task
 def minimum(c):
+    print('installing')
     install_minimum(c)
+    print('checking dependencies')
     check_dependencies(c)
+    print('Unit Testing')
     unit(c)
+    print('Integration Testing')
     integration(c)
 
 
